@@ -1,0 +1,20 @@
+# Credit card statements and financial data — never push to remote
+statements/
+receipts/
+data.json
+*.csv
+*.CSV
+
+# Generated report (re-generate with `node analyze.js`)
+report.html
+
+# Old HTML app (replaced by analyze.js)
+index.html
+
+# Claude Code config
+.claude/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
